@@ -1,0 +1,671 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="THE GRAND TABLE — An extraordinary fine dining experience.">
+    <title>THE GRAND TABLE | Fine Dining</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-logo">GT</div>
+        <p>THE GRAND TABLE</p>
+        <span>AN EXPERIENCE BEYOND DINING</span>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="brand">
+                <span class="brand-icon">G</span>
+                <span class="brand-text">
+                    THE GRAND TABLE
+                    <small>FINE DINING EXPERIENCE</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">Our Story</a>
+                <a href="#menu" class="nav-link">The Menu</a>
+                <a href="#special" class="nav-link">Specialities</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#reservation" class="nav-book">Reserve a Table <span>↗</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-image"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content container">
+                <div class="eyebrow light-eyebrow">
+                    <span></span> WELCOME TO THE GRAND TABLE <span></span>
+                </div>
+
+                <h1>
+                    An Experience<br>
+                    Beyond <em>Dining.</em>
+                </h1>
+
+                <p>
+                    Where extraordinary flavours meet unforgettable moments.
+                    Discover the art of fine dining in every detail.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-gold">
+                        Explore Our Menu <span>↗</span>
+                    </a>
+                    <a href="#reservation" class="btn btn-outline">
+                        Reserve Your Table
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>01 — 06</span>
+                <span class="scroll-line"></span>
+                <span>SCROLL TO DISCOVER</span>
+            </div>
+
+            <div class="hero-side-text">A JOURNEY OF TASTE & ELEGANCE</div>
+        </section>
+
+        <!-- INTRO STRIP -->
+        <section class="intro-strip">
+            <div class="container intro-inner">
+                <span>EXCEPTIONAL INGREDIENTS</span>
+                <i>✦</i>
+                <span>ARTISANAL CRAFT</span>
+                <i>✦</i>
+                <span>TIMELESS HOSPITALITY</span>
+                <i>✦</i>
+                <span>MEMORABLE MOMENTS</span>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about section-padding" id="about">
+            <div class="container about-grid">
+
+                <div class="about-visual reveal">
+                    <div class="about-main-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=85"
+                            alt="Elegant fine dining restaurant interior">
+                        <span class="image-caption">THE ART OF FINE DINING</span>
+                    </div>
+
+                    <div class="about-small-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=85"
+                            alt="Beautiful restaurant atmosphere">
+                    </div>
+
+                    <div class="experience-stamp">
+                        <span>THE GRAND</span>
+                        <strong>G</strong>
+                        <span>EXPERIENCE</span>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <div class="eyebrow">
+                        <span></span> OUR STORY
+                    </div>
+
+                    <h2>
+                        More Than A Meal,<br>
+                        <em>A Beautiful Memory.</em>
+                    </h2>
+
+                    <p class="about-lead">
+                        We believe that great food is not simply prepared.
+                        It is imagined, crafted and presented with passion.
+                    </p>
+
+                    <p>
+                        At THE GRAND TABLE, every detail tells a story.
+                        From carefully selected ingredients to beautifully
+                        presented dishes, we bring together culinary
+                        creativity and warm hospitality to create an
+                        experience worth remembering.
+                    </p>
+
+                    <a href="#special" class="text-link">
+                        Discover Our Philosophy <span>↗</span>
+                    </a>
+
+                    <div class="about-signature">
+                        <span>Crafted with passion</span>
+                        <strong>THE GRAND TABLE</strong>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <div class="eyebrow light-eyebrow">
+                        <span></span> A TASTE OF EXCELLENCE
+                    </div>
+                    <h2>Our Signature <em>Menu</em></h2>
+                    <p>
+                        A thoughtful collection of flavours, made to delight
+                        every sense.
+                    </p>
+                </div>
+
+                <div class="menu-filters">
+                    <button class="filter-btn active" data-filter="all">All Dishes</button>
+                    <button class="filter-btn" data-filter="starters">Starters</button>
+                    <button class="filter-btn" data-filter="mains">Main Course</button>
+                    <button class="filter-btn" data-filter="desserts">Desserts</button>
+                    <button class="filter-btn" data-filter="drinks">Drinks</button>
+                </div>
+
+                <div class="menu-grid">
+
+                    <article class="food-card reveal" data-category="starters">
+                        <div class="food-image">
+                            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700&q=85"
+                                 alt="Fresh gourmet salad">
+                            <span class="food-tag">CHEF'S PICK</span>
+                        </div>
+                        <div class="food-info">
+                            <div class="food-title">
+                                <h3>Garden Elegance</h3>
+                                <span>Rs. 1,250</span>
+                            </div>
+                            <p>Fresh garden greens, roasted nuts and delicate house dressing.</p>
+                        </div>
+                    </article>
+
+                    <article class="food-card reveal" data-category="mains">
+                        <div class="food-image">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700&q=85"
+                                 alt="Gourmet steak dinner">
+                        </div>
+                        <div class="food-info">
+                            <div class="food-title">
+                                <h3>Royal Steak</h3>
+                                <span>Rs. 3,450</span>
+                            </div>
+                            <p>Premium grilled steak with herbs and signature sauce.</p>
+                        </div>
+                    </article>
+
+                    <article class="food-card reveal" data-category="mains">
+                        <div class="food-image">
+                            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700&q=85"
+                                 alt="Italian pasta">
+                        </div>
+                        <div class="food-info">
+                            <div class="food-title">
+                                <h3>Truffle Pasta</h3>
+                                <span>Rs. 2,150</span>
+                            </div>
+                            <p>Handcrafted pasta with creamy parmesan and truffle essence.</p>
+                        </div>
+                    </article>
+
+                    <article class="food-card reveal" data-category="starters">
+                        <div class="food-image">
+                            <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=700&q=85"
+                                 alt="Gourmet restaurant starter">
+                        </div>
+                        <div class="food-info">
+                            <div class="food-title">
+                                <h3>Golden Bites</h3>
+                                <span>Rs. 1,450</span>
+                            </div>
+                            <p>Crispy handcrafted bites with a rich signature dip.</p>
+                        </div>
+                    </article>
+
+                    <article class="food-card reveal" data-category="desserts">
+                        <div class="food-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700&q=85"
+                                 alt="Chocolate dessert">
+                        </div>
+                        <div class="food-info">
+                            <div class="food-title">
+                                <h3>Velvet Chocolate</h3>
+                                <span>Rs. 1,050</span>
+                            </div>
+                            <p>Rich chocolate layers with a silky, luxurious finish.</p>
+                        </div>
+                    </article>
+
+                    <article class="food-card reveal" data-category="drinks">
+                        <div class="food-image">
+                            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=700&q=85"
+                                 alt="Refreshing fruit drink">
+                        </div>
+                        <div class="food-info">
+                            <div class="food-title">
+                                <h3>Golden Sunset</h3>
+                                <span>Rs. 650</span>
+                            </div>
+                            <p>A refreshing blend of citrus, mint and seasonal fruits.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="menu-bottom">
+                    <span>FRESHLY PREPARED · BEAUTIFULLY SERVED</span>
+                    <a href="#reservation" class="btn btn-light">Book Your Dining Experience ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHEF SPECIAL -->
+        <section class="special section-padding" id="special">
+            <div class="container special-grid">
+
+                <div class="special-content reveal">
+                    <div class="eyebrow">
+                        <span></span> THE CHEF'S SIGNATURE
+                    </div>
+
+                    <h2>A Masterpiece<br>On <em>Every Plate.</em></h2>
+
+                    <p>
+                        A celebration of culinary imagination, carefully
+                        balanced flavours and the finest ingredients.
+                        Our signature creation brings art and taste together
+                        in one unforgettable experience.
+                    </p>
+
+                    <div class="special-details">
+                        <div>
+                            <span>01</span>
+                            <p>Finest Ingredients</p>
+                        </div>
+                        <div>
+                            <span>02</span>
+                            <p>Artful Presentation</p>
+                        </div>
+                        <div>
+                            <span>03</span>
+                            <p>Exceptional Flavour</p>
+                        </div>
+                    </div>
+
+                    <a href="#reservation" class="text-link">
+                        Experience the Signature <span>↗</span>
+                    </a>
+                </div>
+
+                <div class="special-visual reveal">
+                    <img
+                        src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1000&q=90"
+                        alt="Chef signature gourmet dish">
+                    <div class="special-label">
+                        <span>THE GRAND TABLE</span>
+                        <strong>Signature Creation</strong>
+                        <small>AN ART OF FLAVOUR</small>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCE BANNER -->
+        <section class="experience">
+            <div class="experience-bg"></div>
+            <div class="experience-overlay"></div>
+            <div class="experience-content reveal">
+                <div class="eyebrow light-eyebrow">
+                    <span></span> AN EVENING TO REMEMBER <span></span>
+                </div>
+                <h2>Some Moments<br>Deserve <em>Something Special.</em></h2>
+                <p>Come for the food. Stay for the feeling.</p>
+                <a href="#reservation" class="btn btn-gold">Make It Memorable ↗</a>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="gallery section-padding" id="gallery">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <div class="eyebrow">
+                        <span></span> A GLIMPSE INTO OUR WORLD
+                    </div>
+                    <h2>The Art of <em>Atmosphere.</em></h2>
+                    <p>Every corner, every detail, every moment tells a story.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-tall reveal">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=85"
+                             alt="Restaurant interior">
+                        <span>THE AMBIENCE</span>
+                    </div>
+
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=85"
+                             alt="Beautifully presented meal">
+                        <span>THE CUISINE</span>
+                    </div>
+
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=85"
+                             alt="Elegant dining arrangement">
+                        <span>THE EXPERIENCE</span>
+                    </div>
+
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700&q=85"
+                             alt="Fresh culinary preparation">
+                        <span>THE CRAFT</span>
+                    </div>
+
+                    <div class="gallery-item gallery-wide reveal">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1000&q=85"
+                             alt="Beautiful restaurant dining space">
+                        <span>THE GRAND MOMENTS</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials section-padding">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <div class="eyebrow light-eyebrow">
+                        <span></span> WORDS THAT MATTER
+                    </div>
+                    <h2>Stories From Our <em>Guests.</em></h2>
+                </div>
+
+                <div class="testimonial-grid">
+                    <article class="review-card reveal">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "An absolutely beautiful dining experience.
+                            The atmosphere, presentation and flavours
+                            were truly exceptional."
+                        </p>
+                        <div class="review-person">
+                            <span class="review-avatar">A</span>
+                            <div>
+                                <strong>Amelia R.</strong>
+                                <small>DINING GUEST</small>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card featured-review reveal">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "From the first moment to the last, everything
+                            felt thoughtful and special. A wonderful
+                            place for memorable evenings."
+                        </p>
+                        <div class="review-person">
+                            <span class="review-avatar">J</span>
+                            <div>
+                                <strong>James M.</strong>
+                                <small>DINING GUEST</small>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card reveal">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "Beautiful food, elegant surroundings and
+                            warm hospitality. Every detail was
+                            beautifully presented."
+                        </p>
+                        <div class="review-person">
+                            <span class="review-avatar">S</span>
+                            <div>
+                                <strong>Sophia K.</strong>
+                                <small>DINING GUEST</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RESERVATION -->
+        <section class="reservation section-padding" id="reservation">
+            <div class="container reservation-grid">
+
+                <div class="reservation-content reveal">
+                    <div class="eyebrow">
+                        <span></span> YOUR TABLE AWAITS
+                    </div>
+
+                    <h2>Let's Make<br><em>Memories Together.</em></h2>
+
+                    <p>
+                        A beautiful evening begins with a simple reservation.
+                        Choose your preferred date and let us take care
+                        of the rest.
+                    </p>
+
+                    <div class="reservation-note">
+                        <span>✦</span>
+                        <div>
+                            <strong>AN EXPERIENCE WORTH SAVOURING</strong>
+                            <small>Thoughtful service. Beautiful moments.</small>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="reservation-form reveal" id="reservationForm">
+
+                    <div class="form-heading">
+                        <span>THE GRAND TABLE</span>
+                        <h3>Reserve Your Table</h3>
+                        <p>We look forward to welcoming you.</p>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" placeholder="+92 300 1234567"
+                                   pattern="[0-9+() -]{7,20}" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="your@email.com" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Preferred Date *</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Preferred Time *</label>
+                            <select id="time" required>
+                                <option value="">Choose time</option>
+                                <option>12:00 PM</option>
+                                <option>01:00 PM</option>
+                                <option>02:00 PM</option>
+                                <option>06:00 PM</option>
+                                <option>07:00 PM</option>
+                                <option>08:00 PM</option>
+                                <option>09:00 PM</option>
+                                <option>10:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests *</label>
+                        <select id="guests" required>
+                            <option value="">Select guests</option>
+                            <option>1 Guest</option>
+                            <option>2 Guests</option>
+                            <option>3 Guests</option>
+                            <option>4 Guests</option>
+                            <option>5 Guests</option>
+                            <option>6 Guests</option>
+                            <option>7 Guests</option>
+                            <option>8 Guests</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Special Requests</label>
+                        <textarea id="message" rows="3"
+                            placeholder="Any special arrangements?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold form-submit">
+                        Request a Reservation <span>↗</span>
+                    </button>
+
+                    <p class="form-disclaimer">
+                        This demo form displays a local confirmation.
+                        It does not send a real booking to a restaurant.
+                    </p>
+
+                    <div class="form-message" id="formMessage" role="status"></div>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <div class="eyebrow light-eyebrow">
+                        <span></span> COME FIND US
+                    </div>
+                    <h2>We'd Love to <em>Welcome You.</em></h2>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card reveal">
+                        <span class="contact-icon">⌖</span>
+                        <h3>Our Location</h3>
+                        <p>123 Grand Avenue, Your City, Pakistan</p>
+                    </div>
+
+                    <div class="contact-card reveal">
+                        <span class="contact-icon">✆</span>
+                        <h3>Call Us</h3>
+                        <p>+92 300 1234567</p>
+                    </div>
+
+                    <div class="contact-card reveal">
+                        <span class="contact-icon">✉</span>
+                        <h3>Email Us</h3>
+                        <p>hello@thegrandtable.com</p>
+                    </div>
+
+                    <div class="contact-card reveal">
+                        <span class="contact-icon">◷</span>
+                        <h3>Opening Hours</h3>
+                        <p>Daily · 12:00 PM – 11:00 PM</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#home" class="brand footer-logo">
+                        <span class="brand-icon">G</span>
+                        <span class="brand-text">
+                            THE GRAND TABLE
+                            <small>FINE DINING EXPERIENCE</small>
+                        </span>
+                    </a>
+
+                    <p>
+                        Creating extraordinary dining experiences,
+                        one beautiful moment at a time.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>EXPLORE</h4>
+                    <a href="#about">Our Story</a>
+                    <a href="#menu">Our Menu</a>
+                    <a href="#special">Specialities</a>
+                    <a href="#gallery">Gallery</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>VISIT US</h4>
+                    <a href="#contact">Contact</a>
+                    <a href="#reservation">Reservations</a>
+                    <span>Daily: 12 PM – 11 PM</span>
+                </div>
+
+                <div class="footer-links">
+                    <h4>FOLLOW OUR JOURNEY</h4>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+                    <a href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest ↗</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> THE GRAND TABLE. ALL RIGHTS RESERVED.</span>
+                <span>MADE WITH PASSION & ELEGANCE</span>
+                <a href="#home">BACK TO TOP ↑</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
